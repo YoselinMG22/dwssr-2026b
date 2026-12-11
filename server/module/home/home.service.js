@@ -1,6 +1,7 @@
-
-export function getHomeViewModel() {
+function getHomeViewModel() {
   return {
     title: 'Inicio',
   };
 }
+
+export default getHomeViewModel;
