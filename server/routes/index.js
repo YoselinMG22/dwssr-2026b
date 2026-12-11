@@ -1,6 +1,7 @@
 import homeRouter from '../module/home/home.routes.js';
 import diagRouter from '../module/diagnostics/diagnostics.routes.js';
 import userRouter from '../module/users/users.routes.js';
+import projectsRouter from '../module/projects/projects.routes.js';
 
 // CONFIGURACIÓN DE LAS RUTAS DE LOS MÓDULOS
 const domainRoutes = [
@@ -11,6 +12,10 @@ const domainRoutes = [
   {
     basePath: '/users',
     router: userRouter,
+  },
+  {
+    basePath: '/projects',
+    router: projectsRouter,
   },
   {
     basePath: '/',
