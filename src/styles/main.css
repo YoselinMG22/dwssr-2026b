@@ -1,8 +1,7 @@
-/* Línea que informa a Tailwind dónde están las vistas de nuestra app */
 @import "tailwindcss";
 
-/* Indicando a Tailwind dónde están las vistas de nuestra aplicación */
 @source "../../server/views";
+
 /*
 body {
   padding: 50px;
